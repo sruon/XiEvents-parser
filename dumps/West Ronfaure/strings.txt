@@ -1,5 +1,5 @@
 # Strings for West Ronfaure
-# Total: 12552 strings
+# Total: 12562 strings
 
     0: You can set this as your current home point. Once you set a home point, you will return there whenever you are incapacitated.
     1: Set this as current home point? [Yes./No.]
@@ -7356,7 +7356,7 @@
  7352: You receive $0 bayld!
  7353: Your chocobo refuses to partake of the $0.
  7354: Your wing skill improved to $0!
- 7355: Nothing to report.
+ 7355: Nothing to report!
  7356: Orcish scouts lurk in the shadows. Consider yourself warned!
  7357: If you sense danger, just flee into the city. I'll not endanger myself on your account!
  7358: I mustn't chat while on duty. Sorry.
@@ -7414,7 +7414,7 @@
  7410: Our people often fall prey to roving Orcs nearby. Take care out there!
  7411: Some monsters attack without warning. In these woods, Orcs and Goblins are what you should watch out for.
  7412: They rarely prowl in groups, but look out when their friends are nearby. They'll team up to attack you!
- 7413: Nothing to report.
+ 7413: Nothing to report!
  7414: Hey, you there! How did you get in here? Where's your pass?
  7415: This watchtower was built to strengthen Ranperre Gate. You can look around, but stay out of our way.
  7416: Ghelsba and its Orcish camps lie at the foot of mountains yonder. We must be vigilant! They could attack at any time.
@@ -7528,7 +7528,7 @@
  7524: Let me give you this as a token of your achievement.
  7525: What's that? Are all your party members here?
  7526: Where are your party members? [Present and accounted for./They're not here yet.]
- 7527: It's takes two not just to tango, but also to form a party. Report to me once you've gathered your comrades. I'll be the judge of their worth.
+ 7527: It takes two not just to tango, but also to form a party. Report to me once you've gathered your comrades. I'll be the judge of their worth.
  7528: You may not measure up to my elite squad, but keep at it, and someday, maybe you'll win a post here in the watchtower.
  7529: A lone adventurer, eh? You look as though you've seen some battles...but not nearly enough. Train, and grow strong, friend.
  7530: Good job. You do not compare to us yet, but you're well on your way. Good luck, adventurer!
@@ -12553,3 +12553,13 @@
 12549: Rraaawhhh...
 12550: Vraaah...
 12551: The operation was unable to be carried out. Please try again.
+12552: You found a pumpkin! Inside the pumpkin was $0.
+12553: You found something hidden beneath the pumpkin.
+12554: You found a note beneath the pumpkin with "[C/R/O/S/S/O/V/E/R]" written on it.
+12555: You have found a pumpkin with $0 inside!
+12556: You have found all the pumpkins!
+12557: You have found seven or more pumpkins!
+12558: You sense the presence of a pumpkin in this area!
+12559: You have discovered a pumpkin! Cutting it open, you find $0 inside!
+12560: This pumpkin has already been claimed.
+12561: You have discovered five or more pumpkins!

@@ -30,7 +30,7 @@
 
 ## String References
 
-- **7762**: Enter the vortex? [Yes./No.]
+- **7762**: Enter the Emptiness? [Yes./No.]
 
 ## Events
 
@@ -82,7 +82,7 @@
 ```
   0: 0x0001 [0x20] SET_CLI_EVENT_UC_FLAG: Lock player control
   1: 0x0003 [0x24] CREATE_DIALOG(message_id=7762*, default_option=1*, option_flags=0*)
-    → "Enter the vortex? [Yes./No.]"
+    → "Enter the Emptiness? [Yes./No.]"
   2: 0x000A [0x25] WAIT_DIALOG_SELECT()
   3: 0x000B [0x02] IF !(Work_Zone[0] == 0*) GOTO 0x0048
   4: 0x0013 [0x42] SET_CLI_EVENT_CANCEL_DATA()

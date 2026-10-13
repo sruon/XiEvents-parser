@@ -3057,7 +3057,7 @@ SUBROUTINE_0BC1:
  83: 0x1286 [0x23] WAIT_FOR_DIALOG_INTERACTION
  84: 0x1287 [0x79] Aldo (ID: 17780743/0x010F5007) looks at Ulmia (ID: 17780741/0x010F5005) (Basic look)
  85: 0x1291 [0x2B] Aldo (ID: 17780743/0x010F5007) [8688*]:
-    → "I've heard stories of a mysterious gem kept in the Tavnazian Cathedral. If that relic is also magicite, I wonder in what way it's connected with the other magicite found around Vana'diel..."
+    → "I've heard stories of a mysterious gem kept in the Tavnazian Cathedral. One so dangerous that it can never leave the premises."
  86: 0x1298 [0x23] WAIT_FOR_DIALOG_INTERACTION
  87: 0x1299 [0x2B] Aldo (ID: 17780743/0x010F5007) [8689*]:
     → "Deep within the Orc, Quadav, and Yagudo strongholds, there are doors that the beastmen guard with their lives. Beyond those doors lie giant crystals emitting a strange, eerie light."
@@ -3069,7 +3069,7 @@ SUBROUTINE_0BC1:
  93: 0x12B6 [0x52] END_LOAD_SCHEDULER: End scheduler "y006" with entities [LocalPlayer, LocalPlayer], work=74*
  94: 0x12C5 [0x45] LOAD_SCHEDULED_TASK: Load scheduler "y007" with entities [LocalPlayer, LocalPlayer], work=[74*, 0*]
  95: 0x12D6 [0x2B] Aldo (ID: 17780743/0x010F5007) [8690*]:
-    → "If the beastmen were drawn to these crystals and chose those areas to build their towns, then the magicite in the Northlands is more than likely... Hmmm..."
+    → "If the beastmen were drawn to these crystals and chose those areas to build their towns, then the magicite in the Northlands is more than likely... But where would they go? Hmmm..."
  96: 0x12DD [0x55] WAIT_LOAD_SCHEDULER: Wait for scheduler "y007" with entities [LocalPlayer, LocalPlayer], work=74*
  97: 0x12EC [0x2A] GET_REQ_LEVEL(level=3, entity_id=Aldo (ID: 17780743/0x010F5007))
  98: 0x12F2 [0x1C] WAIT(120* ticks)
@@ -3095,7 +3095,7 @@ SUBROUTINE_0BC1:
 117: 0x1376 [0x55] WAIT_LOAD_SCHEDULER: Wait for scheduler "y00d" with entities [LocalPlayer, LocalPlayer], work=74*
 118: 0x1385 [0x45] LOAD_SCHEDULED_TASK: Load scheduler "y009" with entities [LocalPlayer, LocalPlayer], work=[74*, 0*]
 119: 0x1396 [0x2B] Sattal-Mansal (ID: 17780750/0x010F500E) [8692*]:
-    → "Leader! That girl! She's been taken to Doctor Monberaux's!"
+    → "Boss! That girl! She's been taken to Doctor Monberaux's!"
 120: 0x139D [0x4A] LocalPlayer looks at Sattal-Mansal (ID: 17780750/0x010F500E)
 121: 0x13A6 [0x81] SET_ENTITY_BLINKING(blink_flag=0x01, entity=Aldo (ID: 17780743/0x010F5007))
 122: 0x13AC [0x27] REQ_SET(priority=0x03, entity_id=Aldo (ID: 17780743/0x010F5007), tag_num=0x36)
@@ -11997,7 +11997,7 @@ SUBROUTINE_8E71:
 273: 0x8ED3 [0x01] GOTO 0x8F5B
 274: 0x8ED6 [0x02] IF !(ExtData[1]->WorkLocal[12] == 6*) GOTO 0x8EE9
 275: 0x8EDE [0x2B] Unnamed NPC (ID: 17780913/0x010F50B1) [9405*]:
-    → "Luto mentioned something about the rarity of the Glass of All-Seeing."
+    → "Luto mentioned something about the rarity of the Glass of All-Seeing. I wonder if my mirror is..."
 276: 0x8EE5 [0x23] WAIT_FOR_DIALOG_INTERACTION
 277: 0x8EE6 [0x01] GOTO 0x8F5B
 278: 0x8EE9 [0x02] IF !(ExtData[1]->WorkLocal[12] == 7*) GOTO 0x8EFC
@@ -12081,7 +12081,7 @@ SUBROUTINE_8F5B:
 340: 0x9034 [0x01] GOTO 0x9083
 341: 0x9037 [0x02] IF !(ExtData[1]->WorkLocal[12] == 9*) GOTO 0x904A
 342: 0x903F [0x2B] Unnamed NPC (ID: 17780913/0x010F50B1) [9459*]:
-    → "<Player>, do you remember the story that Palometa recited?"
+    → "<Player>, do you remember the story?"
 343: 0x9046 [0x23] WAIT_FOR_DIALOG_INTERACTION
 344: 0x9047 [0x01] GOTO 0x9083
 345: 0x904A [0x02] IF !(ExtData[1]->WorkLocal[12] == 10*) GOTO 0x905D
@@ -19185,7 +19185,7 @@ F1B0: 32 00 80 1F 00 DC 85 DD  85 DE 85 1F 01 6F 00     2............o.
       00 01 02 03 04 05 06 07  08 09 0A 0B 0C 0D 0E 0F
       -- -- -- -- -- -- -- --  -- -- -- -- -- -- -- --
 F1B0:                                               32                 2
-F1C0: 00 80 1F 00 DF 85 E0 85  E1 85 1F 01 6F 1E 23 51  ............o.#Q
+F1C0: 00 80 1F 00 DF 85 E0 85  E1 85 1F 01 6F 1E 24 51  ............o.$Q
 F1D0: 0F 01 6F 70 00                                    ..op.           
 ```
 
@@ -19196,7 +19196,7 @@ F1D0: 0F 01 6F 70 00                                    ..op.
   1: 0xF1C2 [0x1F] MOVE_ENTITY: EventEntity moves to X=-78.367*, Z=-171.321*, Y=-6.101*
   2: 0xF1CA [0x1F] MOVE_ENTITY: Update entity position (mode=1)
   3: 0xF1CC [0x6F] WAIT_FRAME_DELAY: Yield until WaitTime reaches zero
-  4: 0xF1CD [0x1E] EventEntity looks at Mumor (ID: 17781027/0x010F5123) and starts talking
+  4: 0xF1CD [0x1E] EventEntity looks at Mumor (ID: 17781028/0x010F5124) and starts talking
   5: 0xF1D2 [0x6F] WAIT_FRAME_DELAY: Yield until WaitTime reaches zero
   6: 0xF1D3 [0x70] WAIT_ENTITY_RENDER_FLAG: Wait while EventEntity->Render.Flags3 bit 2 is set (cancel turn if not)
   7: 0xF1D4 [0x00] END_REQSTACK()
@@ -19243,7 +19243,7 @@ F1E0: 1F 01 6F 00                                       ..o.
       00 01 02 03 04 05 06 07  08 09 0A 0B 0C 0D 0E 0F
       -- -- -- -- -- -- -- --  -- -- -- -- -- -- -- --
 F1E0:             32 00 80 1F  00 E4 85 E5 85 DE 85 1F      2...........
-F1F0: 01 6F 1E 23 51 0F 01 6F  70 00                    .o.#Q..op.      
+F1F0: 01 6F 1E 24 51 0F 01 6F  70 00                    .o.$Q..op.      
 ```
 
 #### Opcodes
@@ -19253,7 +19253,7 @@ F1F0: 01 6F 1E 23 51 0F 01 6F  70 00                    .o.#Q..op.
   1: 0xF1E7 [0x1F] MOVE_ENTITY: EventEntity moves to X=-77.340*, Z=-169.813*, Y=-6.099*
   2: 0xF1EF [0x1F] MOVE_ENTITY: Update entity position (mode=1)
   3: 0xF1F1 [0x6F] WAIT_FRAME_DELAY: Yield until WaitTime reaches zero
-  4: 0xF1F2 [0x1E] EventEntity looks at Mumor (ID: 17781027/0x010F5123) and starts talking
+  4: 0xF1F2 [0x1E] EventEntity looks at Mumor (ID: 17781028/0x010F5124) and starts talking
   5: 0xF1F7 [0x6F] WAIT_FRAME_DELAY: Yield until WaitTime reaches zero
   6: 0xF1F8 [0x70] WAIT_ENTITY_RENDER_FLAG: Wait while EventEntity->Render.Flags3 bit 2 is set (cancel turn if not)
   7: 0xF1F9 [0x00] END_REQSTACK()
@@ -19273,7 +19273,7 @@ F1F0: 01 6F 1E 23 51 0F 01 6F  70 00                    .o.#Q..op.
       00 01 02 03 04 05 06 07  08 09 0A 0B 0C 0D 0E 0F
       -- -- -- -- -- -- -- --  -- -- -- -- -- -- -- --
 F1F0:                                32 00 80 1F 00 E6            2.....
-F200: 85 E7 85 9E 81 1F 01 6F  79 00 F8 FF FF 7F 23 51  .......oy.....#Q
+F200: 85 E7 85 9E 81 1F 01 6F  79 00 F8 FF FF 7F 24 51  .......oy.....$Q
 F210: 0F 01 00                                          ...             
 ```
 
@@ -19284,7 +19284,7 @@ F210: 0F 01 00                                          ...
   1: 0xF1FD [0x1F] MOVE_ENTITY: EventEntity moves to X=-76.866*, Z=-169.688*, Y=-6.100*
   2: 0xF205 [0x1F] MOVE_ENTITY: Update entity position (mode=1)
   3: 0xF207 [0x6F] WAIT_FRAME_DELAY: Yield until WaitTime reaches zero
-  4: 0xF208 [0x79] EventEntity looks at Mumor (ID: 17781027/0x010F5123) (Basic look)
+  4: 0xF208 [0x79] EventEntity looks at Mumor (ID: 17781028/0x010F5124) (Basic look)
   5: 0xF212 [0x00] END_REQSTACK()
 ```
 
@@ -19357,7 +19357,7 @@ F230: EC 85 ED 85 AC 81 1F 01  6F 00                    ........o.
       00 01 02 03 04 05 06 07  08 09 0A 0B 0C 0D 0E 0F
       -- -- -- -- -- -- -- --  -- -- -- -- -- -- -- --
 F230:                                32 00 80 1F 00 EE            2.....
-F240: 85 EF 85 AC 81 1F 01 6F  1E 4C 51 0F 01 6F 70 00  .......o.LQ..op.
+F240: 85 EF 85 AC 81 1F 01 6F  1E 4D 51 0F 01 6F 70 00  .......o.MQ..op.
 ```
 
 #### Opcodes
@@ -19367,7 +19367,7 @@ F240: 85 EF 85 AC 81 1F 01 6F  1E 4C 51 0F 01 6F 70 00  .......o.LQ..op.
   1: 0xF23D [0x1F] MOVE_ENTITY: EventEntity moves to X=-29.712*, Z=-139.819*, Y=5.499*
   2: 0xF245 [0x1F] MOVE_ENTITY: Update entity position (mode=1)
   3: 0xF247 [0x6F] WAIT_FRAME_DELAY: Yield until WaitTime reaches zero
-  4: 0xF248 [0x1E] EventEntity looks at Gloom Phantom (ID: 17781068/0x010F514C) and starts talking
+  4: 0xF248 [0x1E] EventEntity looks at Gloom Phantom (ID: 17781069/0x010F514D) and starts talking
   5: 0xF24D [0x6F] WAIT_FRAME_DELAY: Yield until WaitTime reaches zero
   6: 0xF24E [0x70] WAIT_ENTITY_RENDER_FLAG: Wait while EventEntity->Render.Flags3 bit 2 is set (cancel turn if not)
   7: 0xF24F [0x00] END_REQSTACK()

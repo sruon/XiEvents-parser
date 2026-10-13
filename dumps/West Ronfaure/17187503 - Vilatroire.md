@@ -785,7 +785,7 @@ SUBROUTINE_0468:
  77: 0x0492 [0x02] IF !(Work_Zone[0] == 1*) GOTO 0x04C7
  78: 0x049A [0x03] ExtData[1]->WorkLocal[0] = 1*
  79: 0x049F [0x2B] Vilatroire (ID: 17187503/0x010642AF) [7527*]:
-    → "It's takes two not just to tango, but also to form a party. Report to me once you've gathered your comrades. I'll be the judge of their worth."
+    → "It takes two not just to tango, but also to form a party. Report to me once you've gathered your comrades. I'll be the judge of their worth."
  80: 0x04A6 [0x23] WAIT_FOR_DIALOG_INTERACTION
  81: 0x04A7 [0x66] LOAD_EXT_SCHEDULER_MAIN: Load scheduler "tlk1" with entities [Vilatroire (ID: 17187503/0x010642AF), Vilatroire (ID: 17187503/0x010642AF)], work=29*
  82: 0x04B6 [0x53] WAIT_SCHEDULER_TASK: Wait for scheduler "tlk1" with entities [Vilatroire (ID: 17187503/0x010642AF), Vilatroire (ID: 17187503/0x010642AF)]

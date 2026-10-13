@@ -1,5 +1,5 @@
 # Strings for Aht Urhgan Whitegate
-# Total: 14391 strings
+# Total: 14401 strings
 
     0: A mog tablet has been discovered in [West Ronfaure/East Ronfaure/the La Theine Plateau/the Valkurm Dunes/Jugner Forest/the Batallia Downs/North Gustaberg/South Gustaberg/the Konschtat Highlands/the Pashhow Marshlands/the Rolanberry Fields/Beaucedine Glacier/Xarcabard/West Sarutabaruta/East Sarutabaruta/the Tahrongi Canyon/the Buburimu Peninsula/the Meriphataud Mountains/the Sauromugue Champaign/Qufim Island/Behemoth's Dominion/Cape Teriggan/the Eastern Altepa Desert/the Sanctuary of Zi'Tah/Ro'Maeve/the Yuhtunga Jungle/the Yhoator Jungle/the Western Altepa Desert/the Valley of Sorrows]!
     1: The complete set of mog tablets has been restored to Ru'Lude Gardens! The ancient magic of King Kupofried permeates the air to instill adventurers in this area with its Super Kupowers!
@@ -4611,7 +4611,7 @@
  4607: Go to Bhaflau Thickets? [Yes./No.]
  4608: Visit the Chocobo Circuit? [Off to the races!/Not right now.]
  4609: Enter "The Pit"? [Let the games begin!/Not right now.]
- 4610: You cannot use the runic portal without the Empire's authorization.
+ 4610: You cannot use the runic portal without Imperial authorization.
  4611: Confirming $3... You are authorized to use the runic portal.
  4612: Confirming Imperial authorization... Confirming $3... You are authorized to use the runic portal.
  4613: Confirming Imperial authorization... You are authorized to use the runic portal.
@@ -4649,7 +4649,7 @@
  4645: What's this? I am afraid your Imperial Standing is not high enough. Come back when you have more experience!
  4646: What's this? You haven't registered as a mercenary yet? Make your way to Salaheem's Sentinels, now, and you'll discover a whole side of yourself you never knew!
  4647: Ah, the Astral Candescence is too far for its waves to reach the portals now, so we have to conserve their energy.
- 4648: I'm sorry, but we have orders from the Empire forbidding us from distributing a single $3 until the Astral Candescence is back out of the beastmen's stronghold and safe here in town.
+ 4648: I'm sorry, but we have orders from the Imperial Army forbidding us from distributing a single $3 until the Astral Candescence is back out of the beastmen's stronghold and safe here in town.
  4649: Is there anything else you wanted to ask?
  4650: This Chamber of Passage was built so the Empire could send soldiers to Assault areas at a moment's notice.
  4651: You can use the runic portals inside to travel to a staging point in the blink of an eye.
@@ -4882,7 +4882,7 @@
  4878: DEBUG: Press a button to continue.
  4879: We are the Empress... The Empress and Aht Urhgan are as one...
  4880: Our wishes are the wishes of the Empire...
- 4881: $3n$3@$7406112=g$2757964AD$3$3$2* ?!$6292038$P15*)ADH"f$>$3l$3Fcc
+ 4881: Hah... You lot don't have any idea what it means to rrreaally be mercenaries...
  4882: There's nothin' like being a mercenary! You've gotta get down and dirrrty and show you've got guts! You can't sit arrround expecting the world to come to you if you wanna make waves in this type of work.
  4883: But what d'you know, anyway? You better watch that mouth of yourrrs if you wanna deal with me!
  4884: "")"$30i)g$4260393[6ADf$7cc
@@ -4900,13 +4900,13 @@
  4896: Heh heh, you're doing prrretty well. Looks like some of that mercenary spirit is starting to sink in!
  4897: Then again, it's usually times like these when people start slacking off and scrrrewing everything up.
  4898: I've got a job that's just perrrfect for you. So get rrready and get out there!
- 4899: $P103$P<Player>u$8$i$141p$s/=I
- 4900: 1?gEM $3 [$3W$3$3$3$3$23lAVL$3A$3T$3 [$3gI/$Q%A7i$P13K$P13|%v<Player>up$P15eAD(h\7B]
- 4901: 1?g*A;$] $P13K$P13|%v<Player>u$P15e$W$6L$3A$3T$3 [$3gE7B]
- 4902: GL$3A$3T$3 [$3gI$Q%A7iH/ [$3 [$3W$3$3$3$3$17|$P13"$l$P10m/$3A$3$3^$3 [$L@/%B [`$p$tl$23]
- 4903: ;L$3A$3T$3 [$3gM/$P13K$P103$3x$3 [*65A$P15e$W$P15:<Player>uM6$P16<A/$l$P10m$30$T*60$P15*FHAD(h\7$4981297$l$P10mEfk5"E7)H]
- 4904: $3 [$3W$3$3$3$3$17|$P13"$l$P10mI$Q%A7i$2228813/""&]
- 4905: %9%p5\5=$3998280p $3A$3T$3 [$3g%v<Player>uF5D$P13o%^"=5\5=B/$10 [}A$l$P10m$11$sI$P15K%vH$3$3867248k&$4457033$P13K$P13|$0$P14up$J$n5D->3"B]
+ 4899: You took the official employee promotion test!
+ 4900: We're currently looking for members to take part in the Assault on Leujaoam Sanctum.
+ 4901: These are the Assault missions presently in need of members.
+ 4902: Which Assault would you like to join? [Leujaoam Cleansing./Rare Mineral Mining./Alchemist Escort]
+ 4903: That Assault has a recommended level of 65, allows up to a party of six, and has a time limit of 60 minutes. Do you wish to proceed?
+ 4904: Would you like to join the Leujaoam Cleansing? [Yes./No.]
+ 4905: Very well then. I have registered you for the Assault mission. Now then, gather your team as quickly as possible and head to the location to make your preparations.
  4906: You a mercenary? Huh? An adventurer, you say? Well, whatever.
  4907: Got a question for you, "adventurer." You ever hear the name "Olduum"?
  4908: Heard of it? [Of course./I'm afraid not.]
@@ -5249,7 +5249,7 @@
  5245: No, I've looked into every nook and cranny, but still no sign...
  5246: Nothin' here either!
  5247: Do you think... Do you think we're dealing with a kidnapper?
- 5248: Oh dear, oh dear... What if...what if our benefactor is tied up somewhere!? Or being tortured!?
+ 5248: Oh dear, oh dear... What if...what if our benefactor is tied up somewhere!?
  5249: Why do you always gotta come up with the worst-case scenario?
  5250: But...but...
  5251: Did you hear that, [Miss/Mister] Adventurer? This is like a scene from one of those detective stories!
@@ -5258,9 +5258,9 @@
  5254: Ahem. How may I be of service? Need a keen eye? A strong arm? I'm your boy! Ah, I mean, man!
  5255: Oh! Um, have you...have you seen our benefactor anywhere?
  5256: I think we're getting ahead of ourselves here.
- 5257: Allow me to explain. As you probably overheard, we're looking for someone.
- 5258: You see, the owner of the mansion in which we work--our employer and dear benefactor--has gone missing.
- 5259: Building on the business of previous generations, our employer has become an incredible success, and quite well known in the Imperial Ward.
+ 5257: Allow me to explain. We're looking for someone, you see.
+ 5258: It's rather difficult to explain, but the owner of the mansion in which we work--our employer and dear benefactor--has gone missing.
+ 5259: Building on the business of previous generations, our employer worked hard to become an incredible success, and quite well known in the Imperial Ward.
  5260: This eminent personage went for a stroll with one of our fellow retainers yesterday, but never returned to the mansion. We've been searching ever since.
  5261: Our most refined and courteous benefactor should be easy to spot amongst the rag-tag mercenary and adventurer population of Al Zahbi.
  5262: That piercing gaze, eyes shining like golden jewels...or perhaps lapis lazuli...or maybe more of a ruby sparkle...
@@ -5268,7 +5268,7 @@
  5264: Such a striking person should be very difficult to miss...
  5265: Hmmm... That sounds kind of familiar...
  5266: Well!? Have you seen our boss or not!?
- 5267: I see so many people come through here, it's really hard to say for sure...
+ 5267: I see so many people come through here, it's really hard to remember...
  5268: Oh dear... If no one has seen our wonderful benefactor, then "kidnapped" must be the only answer...
  5269: Hmm. You have a certain look about you... Are you one of those adventurers from the West?
  5270: I knew it! Then I must ask your help.
@@ -14392,3 +14392,13 @@
 14388: You are unable further delve into in The Voracious Resurgence until you make more progress in The Treasures of Aht Urhgan mission story line.
 14389: You are unable to delve further into The Voracious Resurgence storyline because Gadalar has been captured.
 14390: It would behoove you to head to where the slugs lie in Caedarva Mire.
+14391: You found a pumpkin! Inside the pumpkin was $0.
+14392: You found something hidden beneath the pumpkin.
+14393: You found a note beneath the pumpkin with "[C/R/O/S/S/O/V/E/R]" written on it.
+14394: You have found a pumpkin with $0 inside!
+14395: You have found all the pumpkins!
+14396: You have found seven or more pumpkins!
+14397: You sense the presence of a pumpkin in this area!
+14398: You have discovered a pumpkin! Cutting it open, you find $0 inside!
+14399: This pumpkin has already been claimed.
+14400: You have discovered five or more pumpkins!

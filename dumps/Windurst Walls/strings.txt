@@ -1,5 +1,5 @@
 # Strings for Windurst Walls
-# Total: 11517 strings
+# Total: 11527 strings
 
     0: Tallying conquest results...
     1: Conquest results tallied.
@@ -11518,3 +11518,13 @@
 11514: You were unable to use the specified appearance for your character.
 11515: eye X=$0 Y=$1 Z=$2
 11516: [Current Time/Time Purchased/Validity Period/Time Previously Changed] // :: ($0)
+11517: You found a pumpkin! Inside the pumpkin was $0.
+11518: You found something hidden beneath the pumpkin.
+11519: You found a note beneath the pumpkin with "[C/R/O/S/S/O/V/E/R]" written on it.
+11520: You have found a pumpkin with $0 inside!
+11521: You have found all the pumpkins!
+11522: You have found seven or more pumpkins!
+11523: You sense the presence of a pumpkin in this area!
+11524: You have discovered a pumpkin! Cutting it open, you find $0 inside!
+11525: This pumpkin has already been claimed.
+11526: You have discovered five or more pumpkins!

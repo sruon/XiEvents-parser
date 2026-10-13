@@ -1,5 +1,5 @@
 # Strings for Northern San d'Oria
-# Total: 19411 strings
+# Total: 19421 strings
 
     0: A recruit? What do you want with this gatehouse?
     1: Only citizens of San d'Oria may apply for missions here. Go see your country's consulate in Northern San d'Oria.
@@ -12955,7 +12955,7 @@
 12951: Ahem, now let me introduce myself...
 12952: Ah, you are back. How was your battle with the avatar?
 12953: Remember, the protocrystals will only resonate with the tuning forks ever so often. Use this time to rest before taking upon another challenge.
-12954: Would you be interested in purchasing some adventurer-issue armor? Be careful when selecting, as we accept no refunds.
+12954: Would you be interested in some adventurer-issue armor? Be careful when selecting, as we accept no refunds.
 12955: Currently, the cathedral is conducting preparations for the Rites of Succession. If it were not for the outbreak at the coming-of-age ceremony, the services of the Temple Knights would not have been necessary...
 12956: The responsibility of conducting such an important event has taken its toll on all of us here. Even His Holiness has been on edge as of late.
 12957: I'm sorry [Lord/Lady] <Player>, but due to matters of security, I am not to allow anyone into the chateau until the Rites of Succession have taken place.
@@ -13131,7 +13131,7 @@
 13127: I see... That is quite disappointing...
 13128: Ah, I heard from my men that you have been successful in escorting the missus. I applaud you on your composure throughout the task.
 13129: <Sigh> I have the feeling this may not be the last time the missus goes galavanting about the necropolis. When that time comes, again we may require your assistance.
-13130: Forget not the labors of the common folk, as they ever support this mighty kingdom.
+13130: I find there is no end to the limits of our anxieties...
 13131: It's time for the Egg Hunt Egg-stravaganza, kupo! Here, take this "initial egg." Collect and trade eggs until you have made a "First 3" combination. When you're done, bring the combo back to me for an egg-squisite prize, kupo!
 13132: This year, those who make special undecennial combinations will receive particularly egg-ceptional prizes, kupo!
 13133: Of course, we wouldn't want you counting your chocobos before they hatch. Please egg-xert the effort to make a "First 3" combination before going all out on these spegg-tacular new ones, kupo.
@@ -13373,7 +13373,7 @@
 13369: He would be the grandson of Francmage M Mistalle, the Royal Knight you were investigating earlier.
 13370: That Sir Louverance had retired from the Royal Knights is common knowledge; however, I have heard nothing of his enlistment in the order of Temple Knights.
 13371: If we high priests were not informed of his return to military service, he must be entrusted with a mission of the highest importance indeed.
-13372: It would seem to me that if Sir Louverance is traveling by airship, then the wisest place to search for him would be the port. Do you not agree?
+13372: It would seem to me that if he is traveling by airship, then the wisest place to search for him would be the port. Do you not agree?
 13373: I was not aware that Sir Louverance was acting as an envoy for the cathedral.
 13374: However, if he is traveling by airship, perhaps you should await his return to San d'Oria at the port.
 13375: Ah, <Player>. My curiosity was sufficiently piqued to do some investigating of my own into the Knights Mistalle...
@@ -19412,3 +19412,13 @@
 19408: Start which? [None for now./Rise of the Zilart./A Crystallinbe Prophecy./A Shantotto Ascension./Chains of Promathia./Abyssea./Seekers of Adoulin./Rhapsodies of Vana'diel.]
 19409: Start the previously postponed storyline [Rise of the Zilart/A Crystalline Prophecy/A Shantotto Ascenaion/Chains of Promathia/Abyssea/Seekers of Adoulin/Rhapsodies of Vana'diel]?
 19410: Start the storyline? [Yes, please./No, thank you.]
+19411: You found a pumpkin! Inside the pumpkin was $0.
+19412: You found something hidden beneath the pumpkin.
+19413: You found a note beneath the pumpkin with "[C/R/O/S/S/O/V/E/R]" written on it.
+19414: You have found a pumpkin with $0 inside!
+19415: You have found all the pumpkins!
+19416: You have found seven or more pumpkins!
+19417: You sense the presence of a pumpkin in this area!
+19418: You have discovered a pumpkin! Cutting it open, you find $0 inside!
+19419: This pumpkin has already been claimed.
+19420: You have discovered five or more pumpkins!

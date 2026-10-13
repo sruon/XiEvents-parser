@@ -82,7 +82,7 @@
 - **4645**: What's this? I am afraid your Imperial Standing is not high enough. Come back when you have more experience!
 - **4646**: What's this? You haven't registered as a mercenary yet? Make your way to Salaheem's Sentinels, now, and you'll discover a whole side of yourself you never knew!
 - **4647**: Ah, the Astral Candescence is too far for its waves to reach the portals now, so we have to conserve their energy.
-- **4648**: I'm sorry, but we have orders from the Empire forbidding us from distributing a single $3 until the Astral Candescence is back out of the beastmen's stronghold and safe here in town.
+- **4648**: I'm sorry, but we have orders from the Imperial Army forbidding us from distributing a single $3 until the Astral Candescence is back out of the beastmen's stronghold and safe here in town.
 - **4649**: Is there anything else you wanted to ask?
 - **4650**: This Chamber of Passage was built so the Empire could send soldiers to Assault areas at a moment's notice.
 - **4651**: You can use the runic portals inside to travel to a staging point in the blink of an eye.
@@ -302,7 +302,7 @@ SUBROUTINE_00C8:
     → "Ah, the Astral Candescence is too far for its waves to reach the portals now, so we have to conserve their energy."
  27: 0x00F2 [0x23] WAIT_FOR_DIALOG_INTERACTION
  28: 0x00F3 [0x1D] PRINT_EVENT_MESSAGE(message_id=4648*)
-    → "I'm sorry, but we have orders from the Empire forbidding us from distributing a single $3 until the Astral Candescence is back out of the beastmen's stronghold and safe here in town."
+    → "I'm sorry, but we have orders from the Imperial Army forbidding us from distributing a single $3 until the Astral Candescence is back out of the beastmen's stronghold and safe here in town."
  29: 0x00F6 [0x23] WAIT_FOR_DIALOG_INTERACTION
  30: 0x00F7 [0x66] LOAD_EXT_SCHEDULER_MAIN: Load scheduler "thk2" with entities [Sharin-Garin (ID: 16982069/0x01032035), Sharin-Garin (ID: 16982069/0x01032035)], work=40*
  31: 0x0106 [0x27] REQ_SET(priority=0x01, entity_id=Sharin-Garin (ID: 16982069/0x01032035), tag_num=0x02)

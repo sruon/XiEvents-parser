@@ -5,7 +5,7 @@
 | Field            | Value                  |
 |------------------|------------------------|
 | Zone             | Bastok Mines (ID: 234) |
-| Block Size       | 2204 bytes             |
+| Block Size       | 2200 bytes             |
 | Total Events     | 4                      |
 | References Count | 127                    |
 
@@ -16,7 +16,7 @@
 | [65535](#event-65535) | 0x0000       |      1 |              1 |
 | [613](#event-613)     | 0x0001       |    148 |             53 |
 | [614](#event-614)     | 0x0095       |    823 |            169 |
-| [615](#event-615)     | 0x03CC       |    690 |            164 |
+| [615](#event-615)     | 0x03CC       |    686 |            162 |
 
 ## DAT References (imed_data)
 
@@ -69,9 +69,9 @@
 |      44 | 0x4030      |       16432 |
 |      45 | 0x03E7      |         999 |
 |      46 | 0x4048      |       16456 |
-|      47 | 0x4049      |       16457 |
-|      48 | 0x03E6      |         998 |
-|      49 | 0x404B      |       16459 |
+|      47 | 0x03E6      |         998 |
+|      48 | 0x404B      |       16459 |
+|      49 | 0x4049      |       16457 |
 |      50 | 0x403F      |       16447 |
 |      51 | 0x001E      |          30 |
 |      52 | 0x07B5      |        1973 |
@@ -231,13 +231,13 @@
       00 01 02 03 04 05 06 07  08 09 0A 0B 0C 0D 0E 0F
       -- -- -- -- -- -- -- --  -- -- -- -- -- -- -- --
 0000:    02 02 10 00 80 00 84  00 1E F0 FF FF 7F 6F 70   .............op
-0010: 1A DE 04 1D 01 80 23 1D  02 80 23 1D 03 80 23 1A  ......#...#...#.
-0020: EE 04 24 04 80 00 80 00  80 25 02 00 10 00 80 00  ..$......%......
-0030: 6A 00 42 1A DE 04 1D 05  80 23 1D 06 80 23 1D 07  j.B......#...#..
+0010: 1A DA 04 1D 01 80 23 1D  02 80 23 1D 03 80 23 1A  ......#...#...#.
+0020: EA 04 24 04 80 00 80 00  80 25 02 00 10 00 80 00  ..$......%......
+0030: 6A 00 42 1A DA 04 1D 05  80 23 1D 06 80 23 1D 07  j.B......#...#..
 0040: 80 23 1D 08 80 23 1D 09  80 23 03 02 10 0A 80 1D  .#...#...#......
 0050: 0B 80 23 1D 0C 80 23 1D  0D 80 23 1D 0E 80 23 1A  ..#...#...#...#.
-0060: EE 04 03 01 10 0F 80 01  81 00 02 00 10 0F 80 00  ................
-0070: 81 00 1A DE 04 1D 10 80  23 03 01 10 00 80 01 81  ........#.......
+0060: EA 04 03 01 10 0F 80 01  81 00 02 00 10 0F 80 00  ................
+0070: 81 00 1A DA 04 1D 10 80  23 03 01 10 00 80 01 81  ........#.......
 0080: 00 01 93 00 42 1E F0 FF  FF 7F 1D 11 80 23 03 01  ....B........#..
 0090: 10 0F 80 21 00                                    ...!.           
 ```
@@ -249,7 +249,7 @@
   1: 0x0009 [0x1E] EventEntity looks at LocalPlayer and starts talking
   2: 0x000E [0x6F] WAIT_FRAME_DELAY: Yield until WaitTime reaches zero
   3: 0x000F [0x70] WAIT_ENTITY_RENDER_FLAG: Wait while EventEntity->Render.Flags3 bit 2 is set (cancel turn if not)
-  4: 0x0010 [0x1A] CALL_SUBROUTINE(address=0x04DE)
+  4: 0x0010 [0x1A] CALL_SUBROUTINE(address=0x04DA)
   5: 0x0013 [0x1D] PRINT_EVENT_MESSAGE(message_id=16415*)
     → "The time of the Harvest Festival is upon us once more, and with it comes a most wondrous event: a costume contest known as the Pink Masquerade!"
   6: 0x0016 [0x23] WAIT_FOR_DIALOG_INTERACTION
@@ -259,13 +259,13 @@
   9: 0x001B [0x1D] PRINT_EVENT_MESSAGE(message_id=16417*)
     → "At the very least, the masquerade promises to be a refreshing change from your everyday adventures. What say you?"
  10: 0x001E [0x23] WAIT_FOR_DIALOG_INTERACTION
- 11: 0x001F [0x1A] CALL_SUBROUTINE(address=0x04EE)
+ 11: 0x001F [0x1A] CALL_SUBROUTINE(address=0x04EA)
  12: 0x0022 [0x24] CREATE_DIALOG(message_id=16418*, default_option=0*, option_flags=0*)
     → "Participate in the Pink Masquerade? [Sounds like fun!/I think I'll pass.]"
  13: 0x0029 [0x25] WAIT_DIALOG_SELECT()
  14: 0x002A [0x02] IF !(Work_Zone[0] == 0*) GOTO 0x006A
  15: 0x0032 [0x42] SET_CLI_EVENT_CANCEL_DATA()
- 16: 0x0033 [0x1A] CALL_SUBROUTINE(address=0x04DE)
+ 16: 0x0033 [0x1A] CALL_SUBROUTINE(address=0x04DA)
  17: 0x0036 [0x1D] PRINT_EVENT_MESSAGE(message_id=16420*)
     → "Splendid! Let me explain the rules of our little competition."
  18: 0x0039 [0x23] WAIT_FOR_DIALOG_INTERACTION
@@ -294,11 +294,11 @@
  34: 0x005B [0x1D] PRINT_EVENT_MESSAGE(message_id=16428*)
     → "Until then, prepare your most outlandish costume and come back when you're ready to be judged!"
  35: 0x005E [0x23] WAIT_FOR_DIALOG_INTERACTION
- 36: 0x005F [0x1A] CALL_SUBROUTINE(address=0x04EE)
+ 36: 0x005F [0x1A] CALL_SUBROUTINE(address=0x04EA)
  37: 0x0062 [0x03] Work_Zone[1] = 1*
  38: 0x0067 [0x01] GOTO 0x0081
  39: 0x006A [0x02] IF !(Work_Zone[0] == 1*) GOTO 0x0081
- 40: 0x0072 [0x1A] CALL_SUBROUTINE(address=0x04DE)
+ 40: 0x0072 [0x1A] CALL_SUBROUTINE(address=0x04DA)
  41: 0x0075 [0x1D] PRINT_EVENT_MESSAGE(message_id=16419*)
     → "A shame upon shames, to be sure. But there's still time to change your mind--the masquerade is available throughout the duration of the Harvest Festival!"
  42: 0x0078 [0x23] WAIT_FOR_DIALOG_INTERACTION
@@ -338,9 +338,9 @@ SUBROUTINE_0093:
 00C0: 00 01 CB 00 3C 02 00 14  80 0F 80 03 02 10 15 80  ....<...........
 00D0: 24 16 80 05 00 02 00 25  02 00 10 00 80 00 F3 00  $......%........
 00E0: 1D 17 80 23 43 00 43 01  03 05 00 00 10 01 CB 00  ...#C.C.........
-00F0: 01 CA 03 02 00 10 0F 80  00 29 01 1A DE 04 1D 06  .........)......
+00F0: 01 CA 03 02 00 10 0F 80  00 29 01 1A DA 04 1D 06  .........)......
 0100: 80 23 1D 07 80 23 1D 08  80 23 1D 09 80 23 03 02  .#...#...#...#..
-0110: 10 0A 80 1D 0B 80 23 1D  0C 80 23 1A EE 04 03 05  ......#...#.....
+0110: 10 0A 80 1D 0B 80 23 1D  0C 80 23 1A EA 04 03 05  ......#...#.....
 0120: 00 00 10 01 CB 00 01 CA  03 02 00 10 18 80 00 66  ...............f
 0130: 03 1D 19 80 23 03 05 00  00 10 06 02 10 06 03 10  ....#...........
 0140: 06 04 10 06 05 10 06 06  10 06 07 10 06 08 10 06  ................
@@ -352,22 +352,22 @@ SUBROUTINE_0093:
 01A0: 80 01 C4 01 3D 03 00 00  80 0F 80 02 03 17 04 17  ....=...........
 01B0: 00 BD 01 3C 03 00 1C 80  0F 80 01 C4 01 3D 03 00  ...<.........=..
 01C0: 1C 80 0F 80 03 01 00 03  17 0C 01 00 14 01 00 1B  ................
-01D0: 80 9D 0A FE 04 02 10 01  00 1A 80 02 02 10 00 80  ................
-01E0: 00 EA 01 3C 03 00 0F 80  0F 80 0B 01 00 9D 0A FE  ...<............
+01D0: 80 9D 0A FA 04 02 10 01  00 1A 80 02 02 10 00 80  ................
+01E0: 00 EA 01 3C 03 00 0F 80  0F 80 0B 01 00 9D 0A FA  ...<............
 01F0: 04 03 10 01 00 1A 80 02  03 10 00 80 00 06 02 3C  ...............<
-0200: 03 00 18 80 0F 80 0B 01  00 9D 0A FE 04 04 10 01  ................
+0200: 03 00 18 80 0F 80 0B 01  00 9D 0A FA 04 04 10 01  ................
 0210: 00 1A 80 02 04 10 00 80  00 22 02 3C 03 00 14 80  .........".<....
-0220: 0F 80 0B 01 00 9D 0A FE  04 05 10 01 00 1A 80 02  ................
+0220: 0F 80 0B 01 00 9D 0A FA  04 05 10 01 00 1A 80 02  ................
 0230: 05 10 00 80 00 3E 02 3C  03 00 13 80 0F 80 0B 01  .....>.<........
-0240: 00 9D 0A FE 04 06 10 01  00 1A 80 02 06 10 00 80  ................
-0250: 00 5A 02 3C 03 00 1D 80  0F 80 0B 01 00 9D 0A FE  .Z.<............
+0240: 00 9D 0A FA 04 06 10 01  00 1A 80 02 06 10 00 80  ................
+0250: 00 5A 02 3C 03 00 1D 80  0F 80 0B 01 00 9D 0A FA  .Z.<............
 0260: 04 07 10 01 00 1A 80 02  07 10 00 80 00 76 02 3C  .............v.<
-0270: 03 00 1E 80 0F 80 0B 01  00 9D 0A FE 04 08 10 01  ................
+0270: 03 00 1E 80 0F 80 0B 01  00 9D 0A FA 04 08 10 01  ................
 0280: 00 1A 80 02 08 10 00 80  00 92 02 3C 03 00 1F 80  ...........<....
-0290: 0F 80 0B 01 00 9D 0A FE  04 09 10 01 00 1A 80 02  ................
+0290: 0F 80 0B 01 00 9D 0A FA  04 09 10 01 00 1A 80 02  ................
 02A0: 09 10 00 80 00 AE 02 3C  03 00 20 80 0F 80 0B 01  .......<.. .....
-02B0: 00 9D 0A FE 04 00 17 01  00 1A 80 02 00 17 00 80  ................
-02C0: 00 CA 02 3C 03 00 21 80  0F 80 0B 01 00 9D 0A FE  ...<..!.........
+02B0: 00 9D 0A FA 04 00 17 01  00 1A 80 02 00 17 00 80  ................
+02C0: 00 CA 02 3C 03 00 21 80  0F 80 0B 01 00 9D 0A FA  ...<..!.........
 02D0: 04 01 17 01 00 1A 80 02  01 17 00 80 00 E6 02 3C  ...............<
 02E0: 03 00 1B 80 0F 80 D4 03  0F 80 02 10 D4 03 18 80  ................
 02F0: 03 10 D4 03 14 80 04 10  D4 03 13 80 05 10 D4 03  ................
@@ -377,10 +377,10 @@ SUBROUTINE_0093:
 0330: 00 3C 03 0C 03 17 01 8F  01 01 63 03 02 00 10 23  .<........c....#
 0340: 80 00 4A 03 01 CB 00 01  63 03 02 00 10 1C 80 00  ..J.....c.......
 0350: 5B 03 0B 03 17 01 8F 01  01 63 03 03 06 00 00 10  [........c......
-0360: 01 E6 02 01 CA 03 02 00  10 14 80 00 A3 03 1A DE  ................
+0360: 01 E6 02 01 CA 03 02 00  10 14 80 00 A3 03 1A DA  ................
 0370: 04 1D 24 80 23 1D 25 80  23 1D 26 80 23 1D 27 80  ..$.#.%.#.&.#.'.
 0380: 23 1D 28 80 23 03 05 17  29 80 27 10 08 A1 0E 01  #.(.#...).'.....
-0390: 03 1D 2A 80 23 1A EE 04  03 05 00 00 10 01 CB 00  ..*.#...........
+0390: 03 1D 2A 80 23 1A EA 04  03 05 00 00 10 01 CB 00  ..*.#...........
 03A0: 01 CA 03 02 00 10 13 80  00 BF 03 42 03 02 10 15  ...........B....
 03B0: 80 1D 2B 80 23 1D 2C 80  23 05 01 10 01 CA 03 02  ..+.#.,.#.......
 03C0: 00 10 1D 80 00 CA 03 01  CA 03 21 00              ..........!.    
@@ -434,43 +434,43 @@ SUBROUTINE_01C4:
  31: 0x01C4 [0x03] ExtData[1]->WorkLocal[1] = Work_Zone_1700[3]
  32: 0x01C9 [0x0C] ExtData[1]->WorkLocal[1]--
  33: 0x01CC [0x14] ExtData[1]->WorkLocal[1] *= 10*
- 34: 0x01D1 [0x9D] IF (0x04FE) ExtData[1]->WorkLocal[1] = Work_Zone[2] // extra=0x801A
+ 34: 0x01D1 [0x9D] IF (0x04FA) ExtData[1]->WorkLocal[1] = Work_Zone[2] // extra=0x801A
  35: 0x01DB [0x02] IF !(Work_Zone[2] == 0*) GOTO 0x01EA
  36: 0x01E3 [0x3C] SET_BIT_FLAG_CONDITIONAL(target_work_offset=ExtData[1]->WorkLocal[3], bit_index_work_offset=1*, condition_work_offset=1*)
  37: 0x01EA [0x0B] ExtData[1]->WorkLocal[1]++
- 38: 0x01ED [0x9D] IF (0x04FE) ExtData[1]->WorkLocal[1] = Work_Zone[3] // extra=0x801A
+ 38: 0x01ED [0x9D] IF (0x04FA) ExtData[1]->WorkLocal[1] = Work_Zone[3] // extra=0x801A
  39: 0x01F7 [0x02] IF !(Work_Zone[3] == 0*) GOTO 0x0206
  40: 0x01FF [0x3C] SET_BIT_FLAG_CONDITIONAL(target_work_offset=ExtData[1]->WorkLocal[3], bit_index_work_offset=2*, condition_work_offset=1*)
  41: 0x0206 [0x0B] ExtData[1]->WorkLocal[1]++
- 42: 0x0209 [0x9D] IF (0x04FE) ExtData[1]->WorkLocal[1] = Work_Zone[4] // extra=0x801A
+ 42: 0x0209 [0x9D] IF (0x04FA) ExtData[1]->WorkLocal[1] = Work_Zone[4] // extra=0x801A
  43: 0x0213 [0x02] IF !(Work_Zone[4] == 0*) GOTO 0x0222
  44: 0x021B [0x3C] SET_BIT_FLAG_CONDITIONAL(target_work_offset=ExtData[1]->WorkLocal[3], bit_index_work_offset=3*, condition_work_offset=1*)
  45: 0x0222 [0x0B] ExtData[1]->WorkLocal[1]++
- 46: 0x0225 [0x9D] IF (0x04FE) ExtData[1]->WorkLocal[1] = Work_Zone[5] // extra=0x801A
+ 46: 0x0225 [0x9D] IF (0x04FA) ExtData[1]->WorkLocal[1] = Work_Zone[5] // extra=0x801A
  47: 0x022F [0x02] IF !(Work_Zone[5] == 0*) GOTO 0x023E
  48: 0x0237 [0x3C] SET_BIT_FLAG_CONDITIONAL(target_work_offset=ExtData[1]->WorkLocal[3], bit_index_work_offset=4*, condition_work_offset=1*)
  49: 0x023E [0x0B] ExtData[1]->WorkLocal[1]++
- 50: 0x0241 [0x9D] IF (0x04FE) ExtData[1]->WorkLocal[1] = Work_Zone[6] // extra=0x801A
+ 50: 0x0241 [0x9D] IF (0x04FA) ExtData[1]->WorkLocal[1] = Work_Zone[6] // extra=0x801A
  51: 0x024B [0x02] IF !(Work_Zone[6] == 0*) GOTO 0x025A
  52: 0x0253 [0x3C] SET_BIT_FLAG_CONDITIONAL(target_work_offset=ExtData[1]->WorkLocal[3], bit_index_work_offset=5*, condition_work_offset=1*)
  53: 0x025A [0x0B] ExtData[1]->WorkLocal[1]++
- 54: 0x025D [0x9D] IF (0x04FE) ExtData[1]->WorkLocal[1] = Work_Zone[7] // extra=0x801A
+ 54: 0x025D [0x9D] IF (0x04FA) ExtData[1]->WorkLocal[1] = Work_Zone[7] // extra=0x801A
  55: 0x0267 [0x02] IF !(Work_Zone[7] == 0*) GOTO 0x0276
  56: 0x026F [0x3C] SET_BIT_FLAG_CONDITIONAL(target_work_offset=ExtData[1]->WorkLocal[3], bit_index_work_offset=6*, condition_work_offset=1*)
  57: 0x0276 [0x0B] ExtData[1]->WorkLocal[1]++
- 58: 0x0279 [0x9D] IF (0x04FE) ExtData[1]->WorkLocal[1] = Work_Zone[8] // extra=0x801A
+ 58: 0x0279 [0x9D] IF (0x04FA) ExtData[1]->WorkLocal[1] = Work_Zone[8] // extra=0x801A
  59: 0x0283 [0x02] IF !(Work_Zone[8] == 0*) GOTO 0x0292
  60: 0x028B [0x3C] SET_BIT_FLAG_CONDITIONAL(target_work_offset=ExtData[1]->WorkLocal[3], bit_index_work_offset=7*, condition_work_offset=1*)
  61: 0x0292 [0x0B] ExtData[1]->WorkLocal[1]++
- 62: 0x0295 [0x9D] IF (0x04FE) ExtData[1]->WorkLocal[1] = Work_Zone[9] // extra=0x801A
+ 62: 0x0295 [0x9D] IF (0x04FA) ExtData[1]->WorkLocal[1] = Work_Zone[9] // extra=0x801A
  63: 0x029F [0x02] IF !(Work_Zone[9] == 0*) GOTO 0x02AE
  64: 0x02A7 [0x3C] SET_BIT_FLAG_CONDITIONAL(target_work_offset=ExtData[1]->WorkLocal[3], bit_index_work_offset=8*, condition_work_offset=1*)
  65: 0x02AE [0x0B] ExtData[1]->WorkLocal[1]++
- 66: 0x02B1 [0x9D] IF (0x04FE) ExtData[1]->WorkLocal[1] = Work_Zone_1700[0] // extra=0x801A
+ 66: 0x02B1 [0x9D] IF (0x04FA) ExtData[1]->WorkLocal[1] = Work_Zone_1700[0] // extra=0x801A
  67: 0x02BB [0x02] IF !(Work_Zone_1700[0] == 0*) GOTO 0x02CA
  68: 0x02C3 [0x3C] SET_BIT_FLAG_CONDITIONAL(target_work_offset=ExtData[1]->WorkLocal[3], bit_index_work_offset=9*, condition_work_offset=1*)
  69: 0x02CA [0x0B] ExtData[1]->WorkLocal[1]++
- 70: 0x02CD [0x9D] IF (0x04FE) ExtData[1]->WorkLocal[1] = Work_Zone_1700[1] // extra=0x801A
+ 70: 0x02CD [0x9D] IF (0x04FA) ExtData[1]->WorkLocal[1] = Work_Zone_1700[1] // extra=0x801A
  71: 0x02D7 [0x02] IF !(Work_Zone_1700[1] == 0*) GOTO 0x02E6
  72: 0x02DF [0x3C] SET_BIT_FLAG_CONDITIONAL(target_work_offset=ExtData[1]->WorkLocal[3], bit_index_work_offset=10*, condition_work_offset=1*)
 
@@ -508,255 +508,252 @@ SUBROUTINE_03CA:
 | Field        | Value     |
 |--------------|-----------|
 | Entrypoint   | 0x03CC    |
-| Data Size    | 690 bytes |
-| Instructions | 77        |
+| Data Size    | 686 bytes |
+| Instructions | 75        |
 
 ```
       00 01 02 03 04 05 06 07  08 09 0A 0B 0C 0D 0E 0F
       -- -- -- -- -- -- -- --  -- -- -- -- -- -- -- --
 03C0:                                      42 02 02 10              B...
-03D0: 00 80 02 DC 04 1E F0 FF  FF 7F 02 02 10 2D 80 00  .............-..
-03E0: ED 03 1D 2E 80 23 1D 2F  80 23 01 DC 04 02 02 10  .....#./.#......
-03F0: 30 80 00 00 04 1D 31 80  23 1D 2F 80 23 01 DC 04  0.....1.#./.#...
-0400: 1D 32 80 23 1C 33 80 02  03 10 00 80 02 17 04 03  .2.#.3..........
-0410: 05 17 34 80 01 31 04 02  02 10 0A 80 04 27 04 03  ..4..1.......'..
-0420: 05 17 35 80 01 31 04 13  05 17 14 80 07 05 17 36  ..5..1.........6
-0430: 80 27 10 08 A1 0E 01 03  1C 37 80 1D 38 80 23 02  .'.......7..8.#.
-0440: 03 10 00 80 02 87 04 6E  F8 FF FF 7F 39 80 99 F8  .......n....9...
-0450: FF FF 7F 1D 3A 80 23 1D  3B 80 23 43 00 43 01 02  ....:.#.;.#C.C..
-0460: 04 10 00 80 00 71 04 1A  DE 04 1D 3C 80 23 01 84  .....q.....<.#..
-0470: 04 02 04 10 18 80 00 84  04 1A DE 04 1D 3D 80 23  .............=.#
-0480: 1D 3E 80 23 01 DC 04 02  02 10 0A 80 04 C7 04 6E  .>.#...........n
-0490: F8 FF FF 7F 39 80 99 F8  FF FF 7F 1D 3F 80 23 02  ....9.......?.#.
-04A0: 04 10 00 80 00 B1 04 1A  DE 04 1D 3C 80 23 01 C4  ...........<.#..
-04B0: 04 02 04 10 18 80 00 C4  04 1A DE 04 1D 3D 80 23  .............=.#
-04C0: 1D 40 80 23 01 DC 04 13  03 10 20 80 6E F8 FF FF  .@.#...... .n...
-04D0: 7F 1C 80 99 F8 FF FF 7F  1D 41 80 23 21 00 66 42  .........A.#!.fB
-04E0: 80 F8 FF FF 7F F8 FF FF  7F 74 6C 6B 30 1B 66 42  .........tlk0.fB
-04F0: 80 F8 FF FF 7F F8 FF FF  7F 74 6C 6B 31 1B 43 80  .........tlk1.C.
-0500: 44 80 45 80 46 80 47 80  48 80 49 80 4A 80 4B 80  D.E.F.G.H.I.J.K.
-0510: 4C 80 4D 80 4E 80 4F 80  50 80 51 80 52 80 53 80  L.M.N.O.P.Q.R.S.
-0520: 54 80 55 80 56 80 57 80  58 80 59 80 5A 80 5B 80  T.U.V.W.X.Y.Z.[.
-0530: 5C 80 5D 80 5E 80 5F 80  60 80 61 80 62 80 63 80  \.].^._.`.a.b.c.
-0540: 64 80 65 80 66 80 67 80  68 80 69 80 6A 80 6B 80  d.e.f.g.h.i.j.k.
-0550: 6C 80 6D 80 6E 80 6F 80  70 80 71 80 72 80 73 80  l.m.n.o.p.q.r.s.
-0560: 74 80 75 80 76 80 77 80  78 80 79 80 7A 80 7B 80  t.u.v.w.x.y.z.{.
-0570: 7C 80 7D 80 7E 80 00 80  00 80 00 80 00 80 13 80  |.}.~...........
-0580: 13 80 13 80 13 80 13 80  13 80 13 80 14 80 14 80  ................
+03D0: 00 80 02 D8 04 1E F0 FF  FF 7F 02 02 10 2D 80 00  .............-..
+03E0: E9 03 1D 2E 80 23 01 D8  04 02 02 10 2F 80 00 FC  .....#....../...
+03F0: 03 1D 30 80 23 1D 31 80  23 01 D8 04 1D 32 80 23  ..0.#.1.#....2.#
+0400: 1C 33 80 02 03 10 00 80  02 13 04 03 05 17 34 80  .3............4.
+0410: 01 2D 04 02 02 10 0A 80  04 23 04 03 05 17 35 80  .-.......#....5.
+0420: 01 2D 04 13 05 17 14 80  07 05 17 36 80 27 10 08  .-.........6.'..
+0430: A1 0E 01 03 1C 37 80 1D  38 80 23 02 03 10 00 80  .....7..8.#.....
+0440: 02 83 04 6E F8 FF FF 7F  39 80 99 F8 FF FF 7F 1D  ...n....9.......
+0450: 3A 80 23 1D 3B 80 23 43  00 43 01 02 04 10 00 80  :.#.;.#C.C......
+0460: 00 6D 04 1A DA 04 1D 3C  80 23 01 80 04 02 04 10  .m.....<.#......
+0470: 18 80 00 80 04 1A DA 04  1D 3D 80 23 1D 3E 80 23  .........=.#.>.#
+0480: 01 D8 04 02 02 10 0A 80  04 C3 04 6E F8 FF FF 7F  ...........n....
+0490: 39 80 99 F8 FF FF 7F 1D  3F 80 23 02 04 10 00 80  9.......?.#.....
+04A0: 00 AD 04 1A DA 04 1D 3C  80 23 01 C0 04 02 04 10  .......<.#......
+04B0: 18 80 00 C0 04 1A DA 04  1D 3D 80 23 1D 40 80 23  .........=.#.@.#
+04C0: 01 D8 04 13 03 10 20 80  6E F8 FF FF 7F 1C 80 99  ...... .n.......
+04D0: F8 FF FF 7F 1D 41 80 23  21 00 66 42 80 F8 FF FF  .....A.#!.fB....
+04E0: 7F F8 FF FF 7F 74 6C 6B  30 1B 66 42 80 F8 FF FF  .....tlk0.fB....
+04F0: 7F F8 FF FF 7F 74 6C 6B  31 1B 43 80 44 80 45 80  .....tlk1.C.D.E.
+0500: 46 80 47 80 48 80 49 80  4A 80 4B 80 4C 80 4D 80  F.G.H.I.J.K.L.M.
+0510: 4E 80 4F 80 50 80 51 80  52 80 53 80 54 80 55 80  N.O.P.Q.R.S.T.U.
+0520: 56 80 57 80 58 80 59 80  5A 80 5B 80 5C 80 5D 80  V.W.X.Y.Z.[.\.].
+0530: 5E 80 5F 80 60 80 61 80  62 80 63 80 64 80 65 80  ^._.`.a.b.c.d.e.
+0540: 66 80 67 80 68 80 69 80  6A 80 6B 80 6C 80 6D 80  f.g.h.i.j.k.l.m.
+0550: 6E 80 6F 80 70 80 71 80  72 80 73 80 74 80 75 80  n.o.p.q.r.s.t.u.
+0560: 76 80 77 80 78 80 79 80  7A 80 7B 80 7C 80 7D 80  v.w.x.y.z.{.|.}.
+0570: 7E 80 00 80 00 80 00 80  00 80 13 80 13 80 13 80  ~...............
+0580: 13 80 13 80 13 80 13 80  14 80 14 80 14 80 14 80  ................
 0590: 14 80 14 80 14 80 14 80  14 80 14 80 14 80 14 80  ................
 05A0: 14 80 14 80 14 80 14 80  14 80 14 80 14 80 14 80  ................
 05B0: 14 80 14 80 14 80 14 80  14 80 14 80 14 80 14 80  ................
-05C0: 14 80 14 80 14 80 14 80  14 80 14 80 14 80 18 80  ................
-05D0: 18 80 18 80 18 80 18 80  18 80 18 80 18 80 0F 80  ................
+05C0: 14 80 14 80 14 80 14 80  14 80 18 80 18 80 18 80  ................
+05D0: 18 80 18 80 18 80 18 80  18 80 0F 80 0F 80 0F 80  ................
 05E0: 0F 80 0F 80 0F 80 0F 80  0F 80 0F 80 0F 80 0F 80  ................
-05F0: 0F 80 0F 80 0F 80 00 80  00 80 00 80 00 80 0F 80  ................
-0600: 0F 80 0F 80 0F 80 0F 80  0F 80 00 80 0F 80 0F 80  ................
-0610: 0F 80 0F 80 00 80 0F 80  00 80 00 80 0F 80 0F 80  ................
-0620: 00 80 0F 80 0F 80 00 80  00 80 0F 80 00 80 00 80  ................
-0630: 00 80 0F 80 0F 80 0F 80  00 80 00 80 00 80 0F 80  ................
-0640: 0F 80 00 80 0F 80 00 80  00 80 00 80 00 80 00 80  ................
-0650: 0F 80 00 80 00 80 0F 80  00 80 00 80 00 80 0F 80  ................
-0660: 0F 80 00 80 00 80 0F 80  0F 80 00 80 00 80 0F 80  ................
-0670: 0F 80 00 80 00 80 00 80  00 80 00 80 00 80        ..............  
+05F0: 0F 80 00 80 00 80 00 80  00 80 0F 80 0F 80 0F 80  ................
+0600: 0F 80 0F 80 0F 80 00 80  0F 80 0F 80 0F 80 0F 80  ................
+0610: 00 80 0F 80 00 80 00 80  0F 80 0F 80 00 80 0F 80  ................
+0620: 0F 80 00 80 00 80 0F 80  00 80 00 80 00 80 0F 80  ................
+0630: 0F 80 0F 80 00 80 00 80  00 80 0F 80 0F 80 00 80  ................
+0640: 0F 80 00 80 00 80 00 80  00 80 00 80 0F 80 00 80  ................
+0650: 00 80 0F 80 00 80 00 80  00 80 0F 80 0F 80 00 80  ................
+0660: 00 80 0F 80 0F 80 00 80  00 80 0F 80 0F 80 00 80  ................
+0670: 00 80 00 80 00 80 00 80  00 80                    ..........      
 ```
 
 #### Opcodes
 
 ```
   0: 0x03CC [0x42] SET_CLI_EVENT_CANCEL_DATA()
-  1: 0x03CD [0x02] IF !(Work_Zone[2] <= 0*) GOTO 0x04DC
+  1: 0x03CD [0x02] IF !(Work_Zone[2] <= 0*) GOTO 0x04D8
   2: 0x03D5 [0x1E] EventEntity looks at LocalPlayer and starts talking
-  3: 0x03DA [0x02] IF !(Work_Zone[2] == 999*) GOTO 0x03ED
+  3: 0x03DA [0x02] IF !(Work_Zone[2] == 999*) GOTO 0x03E9
   4: 0x03E2 [0x1D] PRINT_EVENT_MESSAGE(message_id=16456*)
     → "As promised, here is your just reward for doing such a good job in this year's Pink Masquerade."
   5: 0x03E5 [0x23] WAIT_FOR_DIALOG_INTERACTION
-  6: 0x03E6 [0x1D] PRINT_EVENT_MESSAGE(message_id=16457*)
-    → "Though I've got nothing more to give you, I encourage you to participate again to see if you can beat your score!"
-  7: 0x03E9 [0x23] WAIT_FOR_DIALOG_INTERACTION
-  8: 0x03EA [0x01] GOTO 0x04DC
-  9: 0x03ED [0x02] IF !(Work_Zone[2] == 998*) GOTO 0x0400
- 10: 0x03F5 [0x1D] PRINT_EVENT_MESSAGE(message_id=16459*)
+  6: 0x03E6 [0x01] GOTO 0x04D8
+  7: 0x03E9 [0x02] IF !(Work_Zone[2] == 998*) GOTO 0x03FC
+  8: 0x03F1 [0x1D] PRINT_EVENT_MESSAGE(message_id=16459*)
     → "1?g* $P13A$P15JH$3v$3[$3$3gFHh\7$7540264/$fh->3"B"
- 11: 0x03F8 [0x23] WAIT_FOR_DIALOG_INTERACTION
- 12: 0x03F9 [0x1D] PRINT_EVENT_MESSAGE(message_id=16457*)
+  9: 0x03F4 [0x23] WAIT_FOR_DIALOG_INTERACTION
+ 10: 0x03F5 [0x1D] PRINT_EVENT_MESSAGE(message_id=16457*)
     → "Though I've got nothing more to give you, I encourage you to participate again to see if you can beat your score!"
- 13: 0x03FC [0x23] WAIT_FOR_DIALOG_INTERACTION
- 14: 0x03FD [0x01] GOTO 0x04DC
- 15: 0x0400 [0x1D] PRINT_EVENT_MESSAGE(message_id=16447*)
+ 11: 0x03F8 [0x23] WAIT_FOR_DIALOG_INTERACTION
+ 12: 0x03F9 [0x01] GOTO 0x04D8
+ 13: 0x03FC [0x1D] PRINT_EVENT_MESSAGE(message_id=16447*)
     → "Well, well, would you look at that stunning little number. Chief! You have a visitor!"
- 16: 0x0403 [0x23] WAIT_FOR_DIALOG_INTERACTION
- 17: 0x0404 [0x1C] WAIT(30* ticks)
- 18: 0x0407 [0x02] IF !(Work_Zone[3] <= 0*) GOTO 0x0417
- 19: 0x040F [0x03] Work_Zone_1700[5] = 1973*
- 20: 0x0414 [0x01] GOTO 0x0431
- 21: 0x0417 [0x02] IF !(Work_Zone[2] < 20*) GOTO 0x0427
- 22: 0x041F [0x03] Work_Zone_1700[5] = 1974*
- 23: 0x0424 [0x01] GOTO 0x0431
- 24: 0x0427 [0x13] Work_Zone_1700[5] = rand() % 3*
- 25: 0x042C [0x07] Work_Zone_1700[5] += 1968*
+ 14: 0x03FF [0x23] WAIT_FOR_DIALOG_INTERACTION
+ 15: 0x0400 [0x1C] WAIT(30* ticks)
+ 16: 0x0403 [0x02] IF !(Work_Zone[3] <= 0*) GOTO 0x0413
+ 17: 0x040B [0x03] Work_Zone_1700[5] = 1973*
+ 18: 0x0410 [0x01] GOTO 0x042D
+ 19: 0x0413 [0x02] IF !(Work_Zone[2] < 20*) GOTO 0x0423
+ 20: 0x041B [0x03] Work_Zone_1700[5] = 1974*
+ 21: 0x0420 [0x01] GOTO 0x042D
+ 22: 0x0423 [0x13] Work_Zone_1700[5] = rand() % 3*
+ 23: 0x0428 [0x07] Work_Zone_1700[5] += 1968*
 
-SUBROUTINE_0431:
- 26: 0x0431 [0x27] REQ_SET(priority=0x10, entity_id=Unnamed NPC (ID: 17735944/0x010EA108), tag_num=0x03)
- 27: 0x0438 [0x1C] WAIT(240* ticks)
- 28: 0x043B [0x1D] PRINT_EVENT_MESSAGE(message_id=16448*)
+SUBROUTINE_042D:
+ 24: 0x042D [0x27] REQ_SET(priority=0x10, entity_id=Unnamed NPC (ID: 17735944/0x010EA108), tag_num=0x03)
+ 25: 0x0434 [0x1C] WAIT(240* ticks)
+ 26: 0x0437 [0x1D] PRINT_EVENT_MESSAGE(message_id=16448*)
     → "Your score for this outfit is... $0!"
- 29: 0x043E [0x23] WAIT_FOR_DIALOG_INTERACTION
- 30: 0x043F [0x02] IF !(Work_Zone[3] <= 0*) GOTO 0x0487
- 31: 0x0447 [0x6E] EventEntity uses emote 14*
- 32: 0x044E [0x99] Wait for EventEntity animation to complete
- 33: 0x0453 [0x1D] PRINT_EVENT_MESSAGE(message_id=16453*)
+ 27: 0x043A [0x23] WAIT_FOR_DIALOG_INTERACTION
+ 28: 0x043B [0x02] IF !(Work_Zone[3] <= 0*) GOTO 0x0483
+ 29: 0x0443 [0x6E] EventEntity uses emote 14*
+ 30: 0x044A [0x99] Wait for EventEntity animation to complete
+ 31: 0x044F [0x1D] PRINT_EVENT_MESSAGE(message_id=16453*)
     → "Why, this is one of the most splendid outfits we've seen! I am more than pleased to award you [/first/second/third] place!"
- 34: 0x0456 [0x23] WAIT_FOR_DIALOG_INTERACTION
- 35: 0x0457 [0x1D] PRINT_EVENT_MESSAGE(message_id=16454*)
+ 32: 0x0452 [0x23] WAIT_FOR_DIALOG_INTERACTION
+ 33: 0x0453 [0x1D] PRINT_EVENT_MESSAGE(message_id=16454*)
     → "Let me put that wonderful costume of yours up for display on one of our mannequins."
- 36: 0x045A [0x23] WAIT_FOR_DIALOG_INTERACTION
- 37: 0x045B [0x43] SEND_EVENT_UPDATE: Send pending tag to server (packet 0x005B)
- 38: 0x045D [0x43] SEND_EVENT_UPDATE: Check pending flag (skip if not pending)
- 39: 0x045F [0x02] IF !(Work_Zone[4] == 0*) GOTO 0x0471
- 40: 0x0467 [0x1A] CALL_SUBROUTINE(address=0x04DE)
- 41: 0x046A [0x1D] PRINT_EVENT_MESSAGE(message_id=16451*)
+ 34: 0x0456 [0x23] WAIT_FOR_DIALOG_INTERACTION
+ 35: 0x0457 [0x43] SEND_EVENT_UPDATE: Send pending tag to server (packet 0x005B)
+ 36: 0x0459 [0x43] SEND_EVENT_UPDATE: Check pending flag (skip if not pending)
+ 37: 0x045B [0x02] IF !(Work_Zone[4] == 0*) GOTO 0x046D
+ 38: 0x0463 [0x1A] CALL_SUBROUTINE(address=0x04DA)
+ 39: 0x0466 [0x1D] PRINT_EVENT_MESSAGE(message_id=16451*)
     → "Here is your splendid gift, as promised!"
- 42: 0x046D [0x23] WAIT_FOR_DIALOG_INTERACTION
- 43: 0x046E [0x01] GOTO 0x0484
- 44: 0x0471 [0x02] IF !(Work_Zone[4] == 2*) GOTO 0x0484
- 45: 0x0479 [0x1A] CALL_SUBROUTINE(address=0x04DE)
- 46: 0x047C [0x1D] PRINT_EVENT_MESSAGE(message_id=16458*)
+ 40: 0x0469 [0x23] WAIT_FOR_DIALOG_INTERACTION
+ 41: 0x046A [0x01] GOTO 0x0480
+ 42: 0x046D [0x02] IF !(Work_Zone[4] == 2*) GOTO 0x0480
+ 43: 0x0475 [0x1A] CALL_SUBROUTINE(address=0x04DA)
+ 44: 0x0478 [0x1D] PRINT_EVENT_MESSAGE(message_id=16458*)
     → ";5D$!%qM$P13A$P15JI 1?gL$3v$3[$3$3gp2%p<Player>S5\5=B"
- 47: 0x047F [0x23] WAIT_FOR_DIALOG_INTERACTION
- 48: 0x0480 [0x1D] PRINT_EVENT_MESSAGE(message_id=16455*)
+ 45: 0x047B [0x23] WAIT_FOR_DIALOG_INTERACTION
+ 46: 0x047C [0x1D] PRINT_EVENT_MESSAGE(message_id=16455*)
     → "That's all I have for now. See if you can beat your own personal record next time!"
- 49: 0x0483 [0x23] WAIT_FOR_DIALOG_INTERACTION
+ 47: 0x047F [0x23] WAIT_FOR_DIALOG_INTERACTION
 
-SUBROUTINE_0484:
- 50: 0x0484 [0x01] GOTO 0x04DC
- 51: 0x0487 [0x02] IF !(Work_Zone[2] < 20*) GOTO 0x04C7
- 52: 0x048F [0x6E] EventEntity uses emote 14*
- 53: 0x0496 [0x99] Wait for EventEntity animation to complete
- 54: 0x049B [0x1D] PRINT_EVENT_MESSAGE(message_id=16450*)
+SUBROUTINE_0480:
+ 48: 0x0480 [0x01] GOTO 0x04D8
+ 49: 0x0483 [0x02] IF !(Work_Zone[2] < 20*) GOTO 0x04C3
+ 50: 0x048B [0x6E] EventEntity uses emote 14*
+ 51: 0x0492 [0x99] Wait for EventEntity animation to complete
+ 52: 0x0497 [0x1D] PRINT_EVENT_MESSAGE(message_id=16450*)
     → "Congratulations! You have met the bar for success!"
- 55: 0x049E [0x23] WAIT_FOR_DIALOG_INTERACTION
- 56: 0x049F [0x02] IF !(Work_Zone[4] == 0*) GOTO 0x04B1
- 57: 0x04A7 [0x1A] CALL_SUBROUTINE(address=0x04DE)
- 58: 0x04AA [0x1D] PRINT_EVENT_MESSAGE(message_id=16451*)
+ 53: 0x049A [0x23] WAIT_FOR_DIALOG_INTERACTION
+ 54: 0x049B [0x02] IF !(Work_Zone[4] == 0*) GOTO 0x04AD
+ 55: 0x04A3 [0x1A] CALL_SUBROUTINE(address=0x04DA)
+ 56: 0x04A6 [0x1D] PRINT_EVENT_MESSAGE(message_id=16451*)
     → "Here is your splendid gift, as promised!"
- 59: 0x04AD [0x23] WAIT_FOR_DIALOG_INTERACTION
- 60: 0x04AE [0x01] GOTO 0x04C4
- 61: 0x04B1 [0x02] IF !(Work_Zone[4] == 2*) GOTO 0x04C4
- 62: 0x04B9 [0x1A] CALL_SUBROUTINE(address=0x04DE)
- 63: 0x04BC [0x1D] PRINT_EVENT_MESSAGE(message_id=16458*)
+ 57: 0x04A9 [0x23] WAIT_FOR_DIALOG_INTERACTION
+ 58: 0x04AA [0x01] GOTO 0x04C0
+ 59: 0x04AD [0x02] IF !(Work_Zone[4] == 2*) GOTO 0x04C0
+ 60: 0x04B5 [0x1A] CALL_SUBROUTINE(address=0x04DA)
+ 61: 0x04B8 [0x1D] PRINT_EVENT_MESSAGE(message_id=16458*)
     → ";5D$!%qM$P13A$P15JI 1?gL$3v$3[$3$3gp2%p<Player>S5\5=B"
- 64: 0x04BF [0x23] WAIT_FOR_DIALOG_INTERACTION
- 65: 0x04C0 [0x1D] PRINT_EVENT_MESSAGE(message_id=16452*)
+ 62: 0x04BB [0x23] WAIT_FOR_DIALOG_INTERACTION
+ 63: 0x04BC [0x1D] PRINT_EVENT_MESSAGE(message_id=16452*)
     → "I have given you all I have to give, but why not give it another go to see if you can place in the top three?"
- 66: 0x04C3 [0x23] WAIT_FOR_DIALOG_INTERACTION
+ 64: 0x04BF [0x23] WAIT_FOR_DIALOG_INTERACTION
 
-SUBROUTINE_04C4:
- 67: 0x04C4 [0x01] GOTO 0x04DC
- 68: 0x04C7 [0x13] Work_Zone[3] = rand() % 8*
- 69: 0x04CC [0x6E] EventEntity uses emote 12*
- 70: 0x04D3 [0x99] Wait for EventEntity animation to complete
- 71: 0x04D8 [0x1D] PRINT_EVENT_MESSAGE(message_id=16449*)
+SUBROUTINE_04C0:
+ 65: 0x04C0 [0x01] GOTO 0x04D8
+ 66: 0x04C3 [0x13] Work_Zone[3] = rand() % 8*
+ 67: 0x04C8 [0x6E] EventEntity uses emote 12*
+ 68: 0x04CF [0x99] Wait for EventEntity animation to complete
+ 69: 0x04D4 [0x1D] PRINT_EVENT_MESSAGE(message_id=16449*)
     → "[Did your mother dress you in that?/Next time, put your socks on under your shoes!/I've seen worse...but not by much./Maybe if you had offered up some better sweets.../<Yawn> Been there, done that./The chief is wholly unimpressed./What an affront to common sensibility./At least you remembered to brush your teeth./The color scheme was a bit off...] Take your mistakes and learn from them for your next entry!"
- 72: 0x04DB [0x23] WAIT_FOR_DIALOG_INTERACTION
+ 70: 0x04D7 [0x23] WAIT_FOR_DIALOG_INTERACTION
 
-SUBROUTINE_04DC:
- 73: 0x04DC [0x21] END_EVENT
- 74: 0x04DD [0x00] END_REQSTACK()
+SUBROUTINE_04D8:
+ 71: 0x04D8 [0x21] END_EVENT
+ 72: 0x04D9 [0x00] END_REQSTACK()
 
-SUBROUTINE_04DE:
- 75: 0x04DE [0x66] LOAD_EXT_SCHEDULER_MAIN: Load scheduler "tlk0" with entities [EventEntity, EventEntity], work=209*
- 76: 0x04ED [0x1B] RETURN
+SUBROUTINE_04DA:
+ 73: 0x04DA [0x66] LOAD_EXT_SCHEDULER_MAIN: Load scheduler "tlk0" with entities [EventEntity, EventEntity], work=209*
+ 74: 0x04E9 [0x1B] RETURN
 ```
 
 #### Data or dead code:
 
 ```
 # Dead code (unreachable instructions):
-     0x04EE [0x66] LOAD_EXT_SCHEDULER_MAIN: Load scheduler "tlk1" with entities [EventEntity, EventEntity], work=209*
-     0x04FD [0x1B] RETURN
-     0x04FE [0x43] SEND_EVENT_UPDATE: Update flag 0x80
-     0x0500 [0x44] IF_ENTITY_VALID(Unknown NPC (ID: 17792/0x00004580) valid ? continue : jump_to=0x4680)
-     0x0505 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2152235079/0x80488047))
-     0x050A [0x49] Unknown NPC (ID: 1266698880/0x4B804A80) (No speaker name) [0x4C80]:
-     0x0511 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2152628301/0x804E804D))
-     0x0516 [0x4F] EventEntity->StatusEvent = 0x5080 // Custom event value
-     0x0519 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2152890449/0x80528051))
-     0x051E [0x53] WAIT_SCHEDULER_TASK: Wait for scheduler 0x59805880 with entities [Unknown NPC (ID: 1434473600/0x55805480), Unknown NPC (ID: 1468028544/0x57805680)]
-     0x052B [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2153480282/0x805B805A))
-     0x0530 [0x5C] MUSIC_CONTROL: Set Idle (Day) music to song 4525*, volume=4325*
-     0x0536 [0x5F] MULTI_HANDLER_COMPLEX(mode=0x80 - Unknown)
-     0x0538 [0x60] ADJUST_RENDER_FLAGS1_MULTI: Deprecated mode 0x80 (no operation)
-     0x053A [0x61] EventEntity->Render.Flags2 &= ~0x00000001
-     0x053C [0x62] LOAD_EVENT_SCHEDULER: Load scheduler 0x69806880 with entities [Unknown NPC (ID: 1702913152/0x65806480), Unknown NPC (ID: 1736468096/0x67806680)], work=[0x6380, 0x6A80]
-     0x054D [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2154594411/0x806C806B))
-     0x0552 [0x6D] DEPRECATED_OPCODE(unused1=0x6E80, unused2=0x6F80, unused3=0x7080)
-     0x0559 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2154987633/0x80728071))
-     0x055E [0x73] Unknown NPC (ID: 1988130176/0x76807580) casts magic 0x7480 on Unknown NPC (ID: 2021685120/0x78807780)
-     0x0569 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2155511929/0x807A8079))
-     0x056E [0x7B] Unknown NPC (ID: 2105572480/0x7D807C80) stops talking
-     0x0573 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2147516542/0x8000807E))
-     0x0578 [0x00] END_REQSTACK()
-     0x0579 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2147516416/0x80008000))
-     0x057E [0x13] 0x1380 = rand() % 0x1380
-     0x0583 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148761619/0x80138013))
-     0x0588 [0x13] 0x1380 = rand() % 0x1480
-     0x058D [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148827156/0x80148014))
-     0x0592 [0x14] 0x1480 *= 0x1480
-     0x0597 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148827156/0x80148014))
-     0x059C [0x14] 0x1480 *= 0x1480
-     0x05A1 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148827156/0x80148014))
-     0x05A6 [0x14] 0x1480 *= 0x1480
-     0x05AB [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148827156/0x80148014))
-     0x05B0 [0x14] 0x1480 *= 0x1480
-     0x05B5 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148827156/0x80148014))
-     0x05BA [0x14] 0x1480 *= 0x1480
-     0x05BF [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148827156/0x80148014))
-     0x05C4 [0x14] 0x1480 *= 0x1480
-     0x05C9 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148827156/0x80148014))
-     0x05CE [0x18] 0x1880 = atan2(0x1880, 0x1880)
-     0x05D5 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2149089304/0x80188018))
-     0x05DA [0x18] 0x1880 = atan2(0x0F80, 0x0F80)
-     0x05E1 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148499471/0x800F800F))
-     0x05E6 [0x0F] 0x0F80 ^= 0x0F80
-     0x05EB [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148499471/0x800F800F))
-     0x05F0 [0x0F] 0x0F80 ^= 0x0F80
-     0x05F5 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2147516416/0x80008000))
-     0x05FA [0x00] END_REQSTACK()
-     0x05FB [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148499456/0x800F8000))
-     0x0600 [0x0F] 0x0F80 ^= 0x0F80
-     0x0605 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148499471/0x800F800F))
-     0x060A [0x00] END_REQSTACK()
-     0x060B [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148499471/0x800F800F))
-     0x0610 [0x0F] 0x0F80 ^= 0x80
-     0x0615 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2147516431/0x8000800F))
-     0x061A [0x00] END_REQSTACK()
-     0x061B [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148499471/0x800F800F))
-     0x0620 [0x00] END_REQSTACK()
-     0x0621 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148499471/0x800F800F))
-     0x0626 [0x00] END_REQSTACK()
-     0x0627 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148499456/0x800F8000))
-     0x062C [0x00] END_REQSTACK()
-     0x062D [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2147516416/0x80008000))
-     0x0632 [0x0F] 0x0F80 ^= 0x0F80
-     0x0637 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2147516416/0x80008000))
-     0x063C [0x00] END_REQSTACK()
-     0x063D [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148499471/0x800F800F))
-     0x0642 [0x00] END_REQSTACK()
-     0x0643 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2147516431/0x8000800F))
-     0x0648 [0x00] END_REQSTACK()
-     0x0649 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2147516416/0x80008000))
-     0x064E [0x00] END_REQSTACK()
-     0x064F [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2147516431/0x8000800F))
-     0x0654 [0x00] END_REQSTACK()
-     0x0655 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2147516431/0x8000800F))
-     0x065A [0x00] END_REQSTACK()
-     0x065B [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148499456/0x800F8000))
-     0x0660 [0x0F] 0x80 ^= 0x80
-     0x0665 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148499471/0x800F800F))
-     0x066A [0x00] END_REQSTACK()
-     0x066B [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148499456/0x800F8000))
-     0x0670 [0x0F] 0x80 ^= 0x80
-     0x0675 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2147516416/0x80008000))
-     0x067A [0x00] END_REQSTACK()
-     0x067B [0x00] END_REQSTACK()
+     0x04EA [0x66] LOAD_EXT_SCHEDULER_MAIN: Load scheduler "tlk1" with entities [EventEntity, EventEntity], work=209*
+     0x04F9 [0x1B] RETURN
+     0x04FA [0x43] SEND_EVENT_UPDATE: Update flag 0x80
+     0x04FC [0x44] IF_ENTITY_VALID(Unknown NPC (ID: 17792/0x00004580) valid ? continue : jump_to=0x4680)
+     0x0501 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2152235079/0x80488047))
+     0x0506 [0x49] Unknown NPC (ID: 1266698880/0x4B804A80) (No speaker name) [0x4C80]:
+     0x050D [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2152628301/0x804E804D))
+     0x0512 [0x4F] EventEntity->StatusEvent = 0x5080 // Custom event value
+     0x0515 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2152890449/0x80528051))
+     0x051A [0x53] WAIT_SCHEDULER_TASK: Wait for scheduler 0x59805880 with entities [Unknown NPC (ID: 1434473600/0x55805480), Unknown NPC (ID: 1468028544/0x57805680)]
+     0x0527 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2153480282/0x805B805A))
+     0x052C [0x5C] MUSIC_CONTROL: Set Idle (Day) music to song 4525*, volume=4325*
+     0x0532 [0x5F] MULTI_HANDLER_COMPLEX(mode=0x80 - Unknown)
+     0x0534 [0x60] ADJUST_RENDER_FLAGS1_MULTI: Deprecated mode 0x80 (no operation)
+     0x0536 [0x61] EventEntity->Render.Flags2 &= ~0x00000001
+     0x0538 [0x62] LOAD_EVENT_SCHEDULER: Load scheduler 0x69806880 with entities [Unknown NPC (ID: 1702913152/0x65806480), Unknown NPC (ID: 1736468096/0x67806680)], work=[0x6380, 0x6A80]
+     0x0549 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2154594411/0x806C806B))
+     0x054E [0x6D] DEPRECATED_OPCODE(unused1=0x6E80, unused2=0x6F80, unused3=0x7080)
+     0x0555 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2154987633/0x80728071))
+     0x055A [0x73] Unknown NPC (ID: 1988130176/0x76807580) casts magic 0x7480 on Unknown NPC (ID: 2021685120/0x78807780)
+     0x0565 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2155511929/0x807A8079))
+     0x056A [0x7B] Unknown NPC (ID: 2105572480/0x7D807C80) stops talking
+     0x056F [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2147516542/0x8000807E))
+     0x0574 [0x00] END_REQSTACK()
+     0x0575 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2147516416/0x80008000))
+     0x057A [0x13] 0x1380 = rand() % 0x1380
+     0x057F [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148761619/0x80138013))
+     0x0584 [0x13] 0x1380 = rand() % 0x1480
+     0x0589 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148827156/0x80148014))
+     0x058E [0x14] 0x1480 *= 0x1480
+     0x0593 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148827156/0x80148014))
+     0x0598 [0x14] 0x1480 *= 0x1480
+     0x059D [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148827156/0x80148014))
+     0x05A2 [0x14] 0x1480 *= 0x1480
+     0x05A7 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148827156/0x80148014))
+     0x05AC [0x14] 0x1480 *= 0x1480
+     0x05B1 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148827156/0x80148014))
+     0x05B6 [0x14] 0x1480 *= 0x1480
+     0x05BB [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148827156/0x80148014))
+     0x05C0 [0x14] 0x1480 *= 0x1480
+     0x05C5 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148827156/0x80148014))
+     0x05CA [0x18] 0x1880 = atan2(0x1880, 0x1880)
+     0x05D1 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2149089304/0x80188018))
+     0x05D6 [0x18] 0x1880 = atan2(0x0F80, 0x0F80)
+     0x05DD [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148499471/0x800F800F))
+     0x05E2 [0x0F] 0x0F80 ^= 0x0F80
+     0x05E7 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148499471/0x800F800F))
+     0x05EC [0x0F] 0x0F80 ^= 0x0F80
+     0x05F1 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2147516416/0x80008000))
+     0x05F6 [0x00] END_REQSTACK()
+     0x05F7 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148499456/0x800F8000))
+     0x05FC [0x0F] 0x0F80 ^= 0x0F80
+     0x0601 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148499471/0x800F800F))
+     0x0606 [0x00] END_REQSTACK()
+     0x0607 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148499471/0x800F800F))
+     0x060C [0x0F] 0x0F80 ^= 0x80
+     0x0611 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2147516431/0x8000800F))
+     0x0616 [0x00] END_REQSTACK()
+     0x0617 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148499471/0x800F800F))
+     0x061C [0x00] END_REQSTACK()
+     0x061D [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148499471/0x800F800F))
+     0x0622 [0x00] END_REQSTACK()
+     0x0623 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148499456/0x800F8000))
+     0x0628 [0x00] END_REQSTACK()
+     0x0629 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2147516416/0x80008000))
+     0x062E [0x0F] 0x0F80 ^= 0x0F80
+     0x0633 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2147516416/0x80008000))
+     0x0638 [0x00] END_REQSTACK()
+     0x0639 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148499471/0x800F800F))
+     0x063E [0x00] END_REQSTACK()
+     0x063F [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2147516431/0x8000800F))
+     0x0644 [0x00] END_REQSTACK()
+     0x0645 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2147516416/0x80008000))
+     0x064A [0x00] END_REQSTACK()
+     0x064B [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2147516431/0x8000800F))
+     0x0650 [0x00] END_REQSTACK()
+     0x0651 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2147516431/0x8000800F))
+     0x0656 [0x00] END_REQSTACK()
+     0x0657 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148499456/0x800F8000))
+     0x065C [0x0F] 0x80 ^= 0x80
+     0x0661 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148499471/0x800F800F))
+     0x0666 [0x00] END_REQSTACK()
+     0x0667 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2148499456/0x800F8000))
+     0x066C [0x0F] 0x80 ^= 0x80
+     0x0671 [0x80] LOAD_WAIT(entity=Unknown NPC (ID: 2147516416/0x80008000))
+     0x0676 [0x00] END_REQSTACK()
+     0x0677 [0x00] END_REQSTACK()
 ```

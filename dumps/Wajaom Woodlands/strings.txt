@@ -9749,7 +9749,7 @@
  9745: Which objective would you like to undertake? [None for now./$0./$1./$2./$3./$4./$5./$6./$7.]
  9746: No one in your party has set the appropriate Records of Eminence objective.
  9747: $0 will be active the next time you join this battle.
- 9748: Do not...interefere...
+ 9748: Do not...interfere...
  9749: Falak's...seal...
  9750: Open...the gates...!
  9751: One or more of your party members do not meet the prerequisites for this battle.
@@ -9762,14 +9762,14 @@
  9758: Comrade.
  9759: You died an honorable death, and were to have known peace at last.
  9760: Yet what has awoken you from your slumber?
- 9761: How do you respond? [I don't know./Please tell me./Thep ower of the blue.]
+ 9761: How do you respond? [I don't know./Please tell me./The power of the blue.]
  9762: The power of the blue...?
  9763: Could it be the power of the blue?
  9764: And it had invaded my dear comrade?
  9765: Even if that were true...what would be the purpose?
  9766: The power of the blue...?
- 9767: Perhpas further research could shed some insight into this.
- 9768: Could this be the fate of those who aim to overcome death itself?c
+ 9767: Perhaps further research could shed some insight into this.
+ 9768: Could this be the fate of those who aim to overcome death itself...?
  9769: Hmph... We paid all of that clink clink to the Qiqirn and I still have no idea what to look for or how to find it.
  9770: Hey, <Player>! I'm glad you made it!
  9771: I've been searching for the aeropearl, but for whatever reason, it looks like we've got to answer some kind of riddle first.
